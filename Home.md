@@ -11,9 +11,12 @@ We'll update this to be our docs & catchup manual, but for now its easier to exp
  - [x] Linux
  - [x] MacOSX (Well, just clang.. but in theroy should extend to Mac).
 - [ ] JSON Loading
- - [ ] Components Serialize-able to JSON
+ - [x] Components Serialize-able to JSON (Via SeralizerHandler)
  - [ ] Keybinds loadable from file
  - [ ] On-the-fly Component Updates
+- [ ] Barebones "Physics"
+ - [x] Allow for Physics Based Movement
+ - [ ] Collision detection
 - [ ] Barebones "Room" Loading
 - [ ] Barebones "Floor" Loading
  - [ ] Barebones "View"/"Camera"
