@@ -11,8 +11,9 @@ We'll update this to be our docs & catchup manual, but for now its easier to exp
  - [x] Linux
  - [x] MacOSX (Well, just clang.. but in theroy should extend to Mac).
 - [ ] JSON Loading
- - [x] Components Serialize-able to JSON (Via SeralizerHandler)
- - [ ] Keybinds loadable from file
+ - [x] Components Serialize-able to Json::Value
+ - [x] Keybinds loadable from file
+ - [x] Entitys loadable from Json::Value format
  - [ ] On-the-fly Component Updates
 - [ ] Barebones "Physics"
  - [x] Allow for Physics Based Movement
